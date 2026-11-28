@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陈梓晓 · 个人设计作品档案</title>
+<meta name="description" content="陈梓晓个人作品集：平面设计、交互设计、视频制作、IP 设计与绘图插画。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Crect x='0.5' y='0.5' width='63' height='63' fill='none' stroke='%2314161A'/%3E%3Cpath d='M14 22h36M14 32h36M14 42h22' stroke='%2314161A' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+:root{
+  --paper:#ffffff;
+  --ink:#14161a;
+  --muted:#6f7278;
+  --line:#e4e4e4;
+  --line-strong:#111214;
+  --serif:"Noto Serif SC","Songti SC",Songti,SimSun,serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --edge:clamp(20px,4.6vw,64px);
+  --maxw:1240px;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:16.5px;line-height:1.8;-webkit-font-smoothing:antialiased;}
+img{display:block;max-width:100%;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,p,figure,dl,dd{margin:0;}
+ul{margin:0;padding:0;list-style:none;}
+button{font:inherit;color:inherit;}
+::selection{background:var(--ink);color:#fff;}
+
+/* ---------- header ---------- */
+.bar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.bar-in{max-width:var(--maxw);margin:0 auto;padding:0 var(--edge);height:64px;display:flex;align-items:center;gap:22px;}
+.logo{display:flex;align-items:baseline;gap:10px;}
+.logo b{font-family:var(--serif);font-weight:900;font-size:17px;letter-spacing:.14em;}
+.logo i{font-style:normal;font-size:10.5px;letter-spacing:.24em;color:var(--muted);}
+.bar nav{margin-left:auto;display:flex;gap:clamp(16px,2.6vw,34px);font-size:13.5px;letter-spacing:.12em;}
+.bar nav a{position:relative;padding:5px 0;}
+.bar nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;}
+.bar nav a:hover::after,.bar nav a:focus-visible::after{transform:scaleX(1);}
+.bar .mail-sm{font-family:var(--serif);font-size:12.5px;color:var(--muted);letter-spacing:.04em;}
+
+/* ---------- hero ---------- */
+.hero{max-width:var(--maxw);margin:0 auto;padding:clamp(48px,7vw,96px) var(--edge) clamp(28px,4vw,48px);}
+.kicker{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.2em;color:var(--muted);animation:fadeUp .7s ease both;}
+.kicker em{font-style:normal;width:34px;height:1px;background:var(--line-strong);display:inline-block;}
+.name{font-family:var(--serif);font-weight:900;font-size:clamp(54px,11vw,132px);line-height:1.02;letter-spacing:.06em;margin:clamp(18px,3vw,34px) 0 0;animation:fadeUp .8s .06s ease both;}
+.name-latin{font-size:12px;letter-spacing:.38em;color:var(--muted);margin-top:14px;animation:fadeUp .8s .12s ease both;}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:clamp(24px,3.4vw,42px);align-items:start;}
+.lede{font-family:var(--serif);font-weight:600;font-size:clamp(19px,2.1vw,24px);line-height:1.75;max-width:22em;}
+.lede b{font-weight:900;}
+.sub{margin-top:18px;font-size:15px;color:#3a3d42;max-width:30em;}
+.sub-tags{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:20px;}
+.sub-tags span{font-size:12px;letter-spacing:.1em;color:#3a3d42;border:1px solid var(--line);padding:5px 10px;transition:.2s;}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(22px,3vw,34px);}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:13.5px;letter-spacing:.1em;padding:13px 26px;border:1px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer;transition:background .2s,color .2s;}
+.btn:hover,.btn:focus-visible{background:#fff;color:var(--ink);}
+.btn.ghost{background:#fff;color:var(--ink);}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--ink);color:#fff;}
+.hero-figure{margin:0;animation:fadeUp .9s .18s ease both;}
+.hero-figure .shot{transition:border-color .2s;}
+.hero-figure .shot:hover,.hero-figure .shot:focus-visible{border-color:var(--ink);}
+.hero-figure .note{margin-top:14px;font-size:12.5px;color:var(--muted);letter-spacing:.04em;line-height:1.95;}
+
+/* ---------- work ---------- */
+.work{max-width:var(--maxw);margin:0 auto;padding:clamp(40px,6vw,80px) var(--edge) clamp(48px,6vw,88px);}
+.sec-top{display:flex;align-items:baseline;gap:18px;padding-bottom:16px;border-bottom:1px solid var(--line-strong);margin-bottom:clamp(6px,1vw,10px);}
+.sec-top h2{font-family:var(--serif);font-weight:900;font-size:clamp(22px,2.6vw,28px);letter-spacing:.1em;}
+.sec-top .count{font-family:var(--serif);font-size:12px;letter-spacing:.16em;color:var(--muted);margin-left:auto;}
+.entry{display:grid;grid-template-columns:56px minmax(0,.92fr) minmax(0,1.25fr);gap:clamp(18px,3.4vw,44px);padding:clamp(30px,4.2vw,52px) 0;border-bottom:1px solid var(--line);}
+.idx{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3vw,34px);line-height:1;color:#9c9c9c;letter-spacing:.02em;padding-top:4px;}
+.entry h3{font-family:var(--serif);font-weight:900;font-size:clamp(21px,2.5vw,27px);line-height:1.4;letter-spacing:.03em;}
+.kind{font-size:12px;letter-spacing:.14em;color:var(--muted);margin-top:8px;}
+.entry p.desc{font-size:15px;color:#3a3d42;margin-top:14px;max-width:28em;}
+.kv{margin-top:16px;border-top:1px solid var(--line);}
+.kv li{display:flex;gap:14px;padding:7px 0;border-bottom:1px solid var(--line);font-size:12.5px;}
+.kv .k{color:var(--muted);letter-spacing:.1em;flex:none;min-width:5.5em;}
+.kv .v{color:#2a2d32;}
+.entry figure{margin:0;}
+.shots{display:grid;gap:12px;}
+.shot{border:1px solid var(--line);background:#fff;padding:0;cursor:zoom-in;display:block;width:100%;position:relative;}
+.shot img{width:100%;height:auto;}
+.shot .cap{display:flex;justify-content:space-between;gap:12px;padding:8px 10px;border-top:1px solid var(--line);font-size:11px;letter-spacing:.1em;color:var(--muted);}
+
+/* ---------- about ---------- */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.about-in{max-width:var(--maxw);margin:0 auto;padding:clamp(48px,6.5vw,88px) var(--edge);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);}
+.about h2{font-family:var(--serif);font-weight:900;font-size:clamp(22px,2.6vw,28px);letter-spacing:.1em;}
+.about .big{margin-top:20px;font-family:var(--serif);font-weight:600;font-size:clamp(18px,2vw,22px);line-height:1.85;max-width:20em;}
+.about .txt{margin-top:16px;font-size:15px;color:#3a3d42;max-width:30em;}
+.facts{border-top:1px solid var(--line-strong);}
+.facts .row{display:flex;gap:16px;justify-content:space-between;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);}
+.facts .k{font-size:12px;letter-spacing:.14em;color:var(--muted);flex:none;}
+.facts .v{font-family:var(--serif);font-size:14px;text-align:right;letter-spacing:.03em;}
+
+/* ---------- contact ---------- */
+.contact{max-width:var(--maxw);margin:0 auto;padding:clamp(52px,7vw,96px) var(--edge);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:end;}
+.contact h2{font-family:var(--serif);font-weight:900;font-size:clamp(26px,3.4vw,40px);line-height:1.4;letter-spacing:.04em;}
+.contact .note{margin-top:14px;font-size:14px;color:var(--muted);letter-spacing:.04em;}
+.mailbox{border-top:1px solid var(--line-strong);padding-top:18px;}
+.mailbox .lab{font-size:11.5px;letter-spacing:.2em;color:var(--muted);}
+.mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:8px;}
+.addr{font-family:var(--serif);font-size:clamp(17px,2.1vw,22px);letter-spacing:.02em;word-break:break-all;}
+.copy{border:1px solid var(--ink);background:#fff;font-size:11.5px;letter-spacing:.12em;padding:7px 13px;cursor:pointer;transition:.2s;}
+.copy:hover,.copy:focus-visible{background:var(--ink);color:#fff;}
+.mailbox .alt{margin-top:18px;font-size:13px;color:#3a3d42;line-height:1.9;}
+
+footer{border-top:1px solid var(--line);}
+.foot{max-width:var(--maxw);margin:0 auto;padding:20px var(--edge) 26px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:11px;letter-spacing:.1em;color:var(--muted);}
+
+/* ---------- lightbox ---------- */
+.lb{position:fixed;inset:0;z-index:60;background:rgba(12,13,15,.96);display:none;flex-direction:column;justify-content:center;align-items:center;padding:clamp(16px,4vw,48px);}
+.lb.on{display:flex;}
+.lb img{max-width:min(100%,1400px);max-height:78vh;object-fit:contain;border:1px solid rgba(255,255,255,.18);}
+.lb .lbcap{color:#cfcfcf;font-size:12px;letter-spacing:.12em;margin-top:14px;text-align:center;}
+.lb .close{position:absolute;top:16px;right:18px;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;font-size:12px;letter-spacing:.14em;padding:9px 14px;cursor:pointer;}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%);background:none;border:1px solid rgba(255,255,255,.4);color:#fff;font-size:14px;padding:12px 16px;cursor:pointer;}
+.lb .nav.prev{left:14px;}
+.lb .nav.next{right:14px;}
+.lb button:hover,.lb button:focus-visible{background:#fff;color:#111;}
+
+/* ---------- toast ---------- */
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,12px);background:var(--ink);color:#fff;font-size:12.5px;letter-spacing:.1em;padding:10px 20px;opacity:0;transition:.24s;z-index:70;pointer-events:none;}
+.toast.on{opacity:1;transform:translate(-50%,0);}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+
+/* ---------- responsive ---------- */
+@media (max-width:1040px){
+  .hero-grid{grid-template-columns:1fr;}
+  .entry{grid-template-columns:44px minmax(0,1fr);}
+  .entry .shots{grid-column:1 / -1;}
+  .about-in,.contact{grid-template-columns:1fr;}
+  .bar .mail-sm{display:none;}
+}
+@media (max-width:720px){
+  body{font-size:16px;}
+  .bar nav{gap:14px;font-size:13px;}
+  .bar nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:6px 2px;}
+  .logo{padding:6px 0;min-height:44px;align-items:center;}
+  .logo i{display:none;}
+  .name{font-size:clamp(46px,15vw,76px);}
+  .entry{grid-template-columns:1fr;gap:14px;}
+  .idx{font-size:20px;padding:0;color:var(--muted);}
+  .kicker{font-size:14px;letter-spacing:.12em;}
+  .name-latin{font-size:14px;letter-spacing:.2em;}
+  .sub{font-size:15px;}
+  .sub-tags span{font-size:14px;padding:8px 12px;}
+  .sec-top .count{font-size:14px;}
+  .kind{font-size:14px;}
+  .kv li{font-size:14px;gap:12px;}
+  .kv .k{min-width:4.4em;}
+  .shot .cap{font-size:14px;letter-spacing:.04em;padding:10px 12px;}
+  .hero-figure .note{font-size:14px;}
+  .facts .k{font-size:14px;}
+  .facts .v{font-size:14px;}
+  .addr{font-size:16px;display:inline-flex;align-items:center;min-height:44px;}
+  .copy{min-height:44px;min-width:44px;font-size:14px;padding:10px 18px;}
+  .mailbox .lab{font-size:14px;}
+  .mailbox .alt{font-size:14px;}
+  .foot{font-size:14px;letter-spacing:.04em;}
+  .lb .nav.prev{left:8px;}
+  .lb .nav.next{right:8px;}
+  .lb .close{font-size:13px;padding:11px 16px;}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *{animation:none !important;transition:none !important;}
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-in">
+    <a class="logo" href="#top" aria-label="回到页首">
+      <b>陈梓晓</b>
+      <i>CHEN ZIXIAO</i>
+    </a>
+    <nav aria-label="页面导航">
+      <a href="#work">作品</a>
+      <a href="#about">关于</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <span class="mail-sm">1309035425@qq.com</span>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero">
+    <p class="kicker"><em></em>个人工作档案 · 2023 — 2027</p>
+    <h1 class="name">陈梓晓</h1>
+    <p class="name-latin">CHEN ZIXIAO · VISUAL COMMUNICATION</p>
+
+    <div class="hero-grid">
+      <div>
+        <p class="lede">数字媒体艺术设计的学生，<b>把想法做成能被看见、能被点开的东西</b>——从一张海报，到一个能用的 App 界面，再到一段成片。</p>
+        <p class="sub">这份档案收录五个方向的作品：平面设计、交互设计、视频制作、IP 设计与绘图插画。部分项目在真实场景里落地过，部分是完整的自主命题。</p>
+        <div class="sub-tags" aria-label="作品方向">
+          <span>平面设计</span>
+          <span>交互设计</span>
+          <span>视频制作</span>
+          <span>IP 设计</span>
+          <span>绘图插画</span>
+        </div>
+        <div class="acts">
+          <a class="btn" href="#work">进入作品</a>
+          <a class="btn ghost" href="#contact">联系合作</a>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <figure class="shot" data-cap="剪纸动画 · 山寺石阶（场景之一）">
+          <img src="assets/hero-papercut.jpg" alt="剪纸动画场景：僧人沿石阶走向山寺，两侧为层叠的纸雕树形">
+          <figcaption class="cap"><span>剪纸动画 · 山寺石阶</span><span>视频制作 03</span></figcaption>
+        </figure>
+        <p class="note">页面里的作品图片都取自作品集原件：海报、界面、分镜、IP 版面与手绘。点击任意图片可看大图。</p>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 作品 ===== -->
+  <section class="work" id="work">
+    <div class="sec-top">
+      <h2>作品</h2>
+      <span class="count">五个方向 · 八组作品</span>
+    </div>
+
+    <article class="entry">
+      <div class="idx">01</div>
+      <div class="about-txt">
+        <h3>平面设计</h3>
+        <p class="kind">海报设计 / 信息可视化</p>
+        <p class="desc">两组海报：一组是「Farm to Street」水果产品系列，用高饱和色块、丝网印刷质感和手绘线稿把草莓、橙子、蓝莓做成货架上有冲击力的单张；另一组是《德化白瓷 · 东方艺术珍宝》信息海报，用线描插画、工艺流程图与形制分类把一种材料讲清楚。</p>
+        <ul class="kv">
+          <li><span class="k">题材</span><span class="v">水果产品、德化白瓷</span></li>
+          <li><span class="k">手法</span><span class="v">丝网质感、手绘线稿、信息可视化</span></li>
+          <li><span class="k">产出</span><span class="v">3 张系列海报 × 2 组</span></li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure class="shot" data-cap="水果产品系列海报 · 草莓 / 橙子 / 蓝莓">
+          <img src="assets/work-posters-fruit.jpg" alt="草莓、橙子、蓝莓三张水果产品海报，Farm to Street 系列">
+          <figcaption class="cap"><span>水果产品系列</span><span>海报 · 3 张</span></figcaption>
+        </figure>
+        <figure class="shot" data-cap="《德化白瓷 · 东方艺术珍宝》信息海报">
+          <img src="assets/work-posters-porcelain.jpg" alt="德化白瓷三张信息可视化海报：白瓷外观、制作流程、釉色分类">
+          <figcaption class="cap"><span>德化白瓷 · 东方艺术珍宝</span><span>信息海报 · 3 张</span></figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="entry">
+      <div class="idx">02</div>
+      <div class="about-txt">
+        <h3>交互设计</h3>
+        <p class="kind">App 界面与交互流程</p>
+        <p class="desc">「果识」是一个识别野外植物、探索自然的 App：拍照识别之后，把植物的用途、分布、养殖方法、交易与学习串成一条路径。界面做了首页、识别详情、分布地图、植物市场与学习中心五个关键页，绿系配色取自草木与纸张。</p>
+        <ul class="kv">
+          <li><span class="k">模块</span><span class="v">识别 · 地图 · 收藏 · 市场 · 学习</span></li>
+          <li><span class="k">示例</span><span class="v">桑葚、蒲公英、车前草</span></li>
+          <li><span class="k">产出</span><span class="v">5 个关键页面</span></li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure class="shot" data-cap="「果识」App 五个关键页面">
+          <img src="assets/work-app-guoshi.jpg" alt="果识 App 五个界面：首页、植物详情、分布地区、植物市场、学习中心">
+          <figcaption class="cap"><span>果识 · 植物识别 App</span><span>界面 · 5 屏</span></figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="entry">
+      <div class="idx">03</div>
+      <div class="about-txt">
+        <h3>视频制作</h3>
+        <p class="kind">文旅宣传片 / 剪纸动画</p>
+        <p class="desc">两条片子。一条是泉州文旅宣传的分镜：从「一半烟火蒸腾，一半仙气缭绕」的城市开篇，落到美食、宗教场所与蟳埔女花簪。另一条是剪纸动画，用纸质的层叠山形、田野与新裁的花，讲一个人走进寺里的过程。</p>
+        <ul class="kv">
+          <li><span class="k">题材</span><span class="v">城市文旅、剪纸叙事</span></li>
+          <li><span class="k">工作</span><span class="v">分镜、画面、剪辑</span></li>
+          <li><span class="k">产出</span><span class="v">2 条片子 · 8 组画面</span></li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure class="shot" data-cap="泉州文旅宣传片 · 分镜画面">
+          <img src="assets/work-video-quanzhou.jpg" alt="泉州文旅宣传片四组画面：城市开篇、美食、宗教、蟳埔女花簪">
+          <figcaption class="cap"><span>泉州文旅宣传片</span><span>分镜 · 4 组</span></figcaption>
+        </figure>
+        <figure class="shot" data-cap="剪纸动画 · 场景">
+          <img src="assets/work-video-papercut.jpg" alt="剪纸动画四个场景：田埂菊花、海上帆船、寺前石阶、山路佛寺">
+          <figcaption class="cap"><span>剪纸动画</span><span>场景 · 4 组</span></figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="entry">
+      <div class="idx">04</div>
+      <div class="about-txt">
+        <h3>IP 设计</h3>
+        <p class="kind">品牌 IP / 创新创业项目</p>
+        <p class="desc">为武夷岩茶品牌「龙雀」做的 IP 形象「龙雀铁罗汉」：两位角色——茶学青年龙小雀与潮流体验官岩小岚，各有三视图与表情包；配套包装、海报、马克杯、帆布袋、抱枕等文创，以及门店空间设计。</p>
+        <ul class="kv">
+          <li><span class="k">角色</span><span class="v">龙小雀（男）/ 岩小岚（女）</span></li>
+          <li><span class="k">体系</span><span class="v">形象 · 表情 · 包装 · 文创 · 门店</span></li>
+          <li><span class="k">产出</span><span class="v">1 套完整 IP 体系</span></li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure class="shot" data-cap="「龙雀铁罗汉」IP 形象与衍生体系">
+          <img src="assets/work-ip-longque.jpg" alt="龙雀铁罗汉 IP 设计：角色三视图、表情包、包装、海报、文创产品与门店">
+          <figcaption class="cap"><span>龙雀铁罗汉</span><span>IP 体系 · 2 张版面</span></figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="entry">
+      <div class="idx">05</div>
+      <div class="about-txt">
+        <h3>绘图插画</h3>
+        <p class="kind">儿童绘本 / 手绘创作</p>
+        <p class="desc">《寻幻旅行》是一本儿童绘本：以蓝白为主色，设定人物形象、内页分镜与周边（钥匙扣、冰箱贴、杯子、抱枕）。另一部分是手绘练习与创作，人物、场景、局部特写都有。</p>
+        <ul class="kv">
+          <li><span class="k">绘本</span><span class="v">寻幻旅行 · 蓝白配色</span></li>
+          <li><span class="k">产出</span><span class="v">绘本内页、海报、周边</span></li>
+          <li><span class="k">手绘</span><span class="v">人物 · 场景 · 特写</span></li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure class="shot" data-cap="《寻幻旅行》儿童绘本 · 设定与内页">
+          <img src="assets/work-picturebook.jpg" alt="儿童绘本《寻幻旅行》人物设定、绘本内页、海报与周边产品">
+          <figcaption class="cap"><span>寻幻旅行</span><span>绘本 · 3 个版面</span></figcaption>
+        </figure>
+        <figure class="shot" data-cap="手绘插画作品选">
+          <img src="assets/work-handdrawn.jpg" alt="手绘插画六张：古风人物、女孩肖像、楼阁场景、白衣人物、眼睛特写、金发角色">
+          <figcaption class="cap"><span>手绘插画</span><span>作品选 · 7 张</span></figcaption>
+        </figure>
+      </div>
+    </article>
+  </section>
+
+  <!-- ===== 关于 ===== -->
+  <section class="about" id="about">
+    <div class="about-in">
+      <div>
+        <h2>关于</h2>
+        <p class="big">我是陈梓晓，数字媒体艺术设计专业。习惯把一个题目拆成选题、草稿、成稿三段来做，也习惯在成稿之后再回头改一遍。</p>
+        <p class="txt">这份档案按 2023—2027 的工作年度整理，收录的是我自己完整走完流程的作品：从概念、草图到最终交付。需要看某个项目的完整过程或源文件，可以邮件联系。</p>
+      </div>
+      <dl class="facts">
+        <div class="row"><dt class="k">姓名</dt><dd class="v">陈梓晓 / CHEN ZIXIAO</dd></div>
+        <div class="row"><dt class="k">专业</dt><dd class="v">数字媒体艺术设计</dd></div>
+        <div class="row"><dt class="k">档案年度</dt><dd class="v">2023 — 2027</dd></div>
+        <div class="row"><dt class="k">作品方向</dt><dd class="v">平面 · 交互 · 影像 · IP · 插画</dd></div>
+        <div class="row"><dt class="k">所在地</dt><dd class="v">福建 · 泉州</dd></div>
+        <div class="row"><dt class="k">联系</dt><dd class="v">1309035425@qq.com</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ===== 联系 ===== -->
+  <section class="contact" id="contact">
+    <div>
+      <h2>有项目要谈，<br>或者想看看完整过程</h2>
+      <p class="note">合作、约稿、作品集完整版索取，都发这封邮箱。</p>
+    </div>
+    <div class="mailbox">
+      <p class="lab">邮箱 / E-MAIL</p>
+      <div class="mailrow">
+        <a class="addr" href="mailto:1309035425@qq.com" id="mailaddr">1309035425@qq.com</a>
+        <button class="copy" type="button" id="copybtn">复制地址</button>
+      </div>
+      <p class="alt">微信与电话可在邮件中索取；作品更新会先发在邮件列表里。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot">
+    <span>陈梓晓 · 个人设计作品档案</span>
+    <span>2023 — 2027 工作年度</span>
+    <span>本页作品图片均取自本人作品集</span>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="作品大图">
+  <button class="close" type="button" id="lbclose">关闭 ESC</button>
+  <button class="nav prev" type="button" id="lbprev" aria-label="上一张">上一张</button>
+  <img id="lbimg" src="" alt="">
+  <p class="lbcap" id="lbcap"></p>
+  <button class="nav next" type="button" id="lbnext" aria-label="下一张">下一张</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- lightbox ---- */
+  var triggers = Array.prototype.slice.call(document.querySelectorAll(".shot"));
+  var lb = document.getElementById("lb");
+  var lbimg = document.getElementById("lbimg");
+  var lbcap = document.getElementById("lbcap");
+  var current = -1;
+
+  function openAt(i){
+    if(i < 0) i = triggers.length - 1;
+    if(i >= triggers.length) i = 0;
+    current = i;
+    var btn = triggers[i];
+    var img = btn.querySelector("img");
+    lbimg.src = img.src;
+    lbimg.alt = img.alt || "";
+    lbcap.textContent = (btn.getAttribute("data-cap") || "") + "  ·  " + (i + 1) + " / " + triggers.length;
+    lb.classList.add("on");
+    document.body.style.overflow = "hidden";
+  }
+  function closeLb(){
+    lb.classList.remove("on");
+    lbimg.src = "";
+    document.body.style.overflow = "";
+  }
+
+  triggers.forEach(function(btn, i){
+    btn.addEventListener("click", function(){ openAt(i); });
+    btn.addEventListener("keydown", function(e){
+      if(e.key === "Enter" || e.key === " "){
+        e.preventDefault();
+        openAt(i);
+      }
+    });
+    btn.setAttribute("tabindex", "0");
+    btn.setAttribute("role", "button");
+  });
+  document.getElementById("lbclose").addEventListener("click", closeLb);
+  document.getElementById("lbprev").addEventListener("click", function(){ openAt(current - 1); });
+  document.getElementById("lbnext").addEventListener("click", function(){ openAt(current + 1); });
+  lb.addEventListener("click", function(e){ if(e.target === lb) closeLb(); });
+  document.addEventListener("keydown", function(e){
+    if(!lb.classList.contains("on")) return;
+    if(e.key === "Escape") closeLb();
+    if(e.key === "ArrowLeft") openAt(current - 1);
+    if(e.key === "ArrowRight") openAt(current + 1);
+  });
+
+  /* ---- toast + copy ---- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function say(msg){
+    toast.textContent = msg;
+    toast.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("on"); }, 1800);
+  }
+
+  document.getElementById("copybtn").addEventListener("click", function(){
+    var text = "1309035425@qq.com";
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ say("邮箱已复制"); },
+      function(){ say("复制失败，请手动选择邮箱"); });
+    } else {
+      say("邮箱：" + text);
+    }
+  });
+})();
+</script>
+</body>
+</html>
